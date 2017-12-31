@@ -1,0 +1,17 @@
+The new OTP feature of the App us configured by assigning your keys to some variables.
+
+Out of the box, there are two
+
+* google
+* lastpass
+
+You can setup as many as you wish, even move them into a config file and load them in.
+
+===LastPass===
+If you use last pass, you can use "Google Authentication" for your account. Since this app mimics this, follow the instructions for setting this up
+
+https://helpdesk.lastpass.com/multifactor-authentication-options/google-authenticator/
+
+===Google Authentication===
+
+https://support.google.com/accounts/answer/1066447
